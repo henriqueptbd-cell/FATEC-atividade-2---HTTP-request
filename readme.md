@@ -1,5 +1,7 @@
 # Consulta de CEP - Aplicação Web com HTTP Request
 
+# https://fatec-atividade-2-http-request.onrender.com
+
 ## 📋 Descrição do Projeto
 
 Aplicação web desenvolvida para a disciplina de **Desenvolvimento Web I** (Prof. Arley Souza - FATEC) que permite consultar informações de endereço a partir de um CEP (Código de Endereçamento Postal) brasileiro, utilizando a API pública **ViaCEP**.
@@ -223,6 +225,7 @@ PORT=3000
 3. **Acesse a aplicação:**
    - O Render gerará um URL público
    - Compartilhe esse link para apresentação
+   - **Link da aplicação em produção**: https://fatec-atividade-2-http-request.onrender.com
 
 ---
 
